@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { useSite, photo } from '../lib/ctx.js'
-const ORDER = ['pxi-ppu', 'hackathon-stage', 'rooftop', 'talk-ppu', 'ppu-president', 'esn-flags', 'qaddumi-seated', 'galati-xmas', 'birzeit-team', 'snow', 'wla-badge', 'fikra-group', 'pxi-erasmus', 'pxi-night', 'galati-group', 'bran-group', 'hedge', 'autumn']
+const ORDER = ['cotede-group', 'pxi-ppu', 'hackathon-stage', 'cotede-first', 'rooftop', 'talk-ppu', 'ppu-president', 'cotede-demo', 'esn-flags', 'qaddumi-seated', 'galati-xmas', 'birzeit-team', 'cotede-frame', 'snow', 'wla-badge', 'fikra-group', 'pxi-erasmus', 'pxi-night', 'galati-group', 'bran-group', 'hedge', 'autumn']
 export default function Moments() {
   const { t } = useSite()
   const dlg = useRef(null)

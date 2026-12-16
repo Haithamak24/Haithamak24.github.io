@@ -103,6 +103,10 @@ const en = {
     intro: 'Tap any photo to open it.',
     items: {
       'hackathon-stage': 'Winning Ainak Challenges 2026, Birzeit',
+      'cotede-group': 'The Co.Te.De and Gaza Sky Geeks demo day, Dura',
+      'cotede-first': 'First place at Demo Day',
+      'cotede-demo': 'Showing Rafiq to a visitor at Demo Day',
+      'cotede-frame': 'Demo Day at Co.Te.De, December 2026',
       'birzeit-team': 'The finals at Birzeit University',
       'ppu-president': 'Certificate of Pride from the PPU President',
       'talk-ppu': 'Introducing PPU in Galați',
@@ -252,6 +256,10 @@ const ar = {
     intro: 'اضغط على أي صورة لفتحها.',
     items: {
       'hackathon-stage': 'الفوز في تحديات عينك 2026، بيرزيت',
+      'cotede-group': 'يوم العرض في ⁨Co.Te.De⁩ و⁨Gaza Sky Geeks⁩، دورا',
+      'cotede-first': 'المركز الأول في يوم العرض',
+      'cotede-demo': 'أعرض «رفيق» على أحد الزوار في يوم العرض',
+      'cotede-frame': 'يوم العرض في ⁨Co.Te.De⁩، كانون الأول 2026',
       'birzeit-team': 'النهائيات في جامعة بيرزيت',
       'ppu-president': 'شهادة فخر واعتزاز من رئيس الجامعة',
       'talk-ppu': 'أعرّف بجامعتي في غالاتس',
