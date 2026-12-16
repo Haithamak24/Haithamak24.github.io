@@ -37,7 +37,7 @@ const en = {
       { when: 'Aug 2026', where: 'PPU, Hebron', title: 'A Certificate of Pride', body: "The university president honoured me for the win, which helped PPU earn its award for excellence in student participation.", photo: 'ppu-president' },
       { when: 'Aug 2026', where: 'LCOY Palestine, PPU', title: 'Two futures, one headset', body: "I represented Softofy Tech at their booth, running a VR experience that shows the same place before and after climate action. People came out quieter than they went in.", photo: 'softofy-badge' },
       { when: 'Oct 2026', where: 'Ramallah', title: 'Palestine XI', body: "Three days presenting Laqeetha, our graduation project, as a working demo on a tablet, with about 30 seconds per visitor. We didn't win this time, but people told us the idea is needed, and a business owner brought us his own real problem to solve.", photo: 'pxi-booth', video: 'pxi-pitch' },
-      { when: 'Dec 2026', where: 'Co.Te.De, Dura', title: '1st place at Demo Day', body: "Rafiq, the AI assistant Rana Almadhoun and I built for teajar's Debt App, ranked first at the Co.Te.De and Gaza Sky Geeks demo day. Rana joined online, and visitors tried it in their own dialect.", photo: 'cotede-poster', photo2: 'cotede-demo-day' },
+      { when: 'Dec 2026', where: 'Co.Te.De, Dura', title: '1st place at Demo Day', body: "Rafiq, the AI assistant Rana Almadhoun and I built for teajar's Debt App, ranked first at the Co.Te.De and Gaza Sky Geeks demo day. Rana joined online from Gaza, and visitors tried it in their own dialect.", photo: 'cotede-poster', photo2: 'cotede-demo-day' },
     ],
   },
   far: {
@@ -190,7 +190,7 @@ const ar = {
       { when: 'آب 2026', where: 'جامعة بوليتكنك فلسطين', title: 'شهادة فخر واعتزاز', body: 'كرّمني رئيس الجامعة على الفوز، الذي أسهم في تتويج الجامعة بجائزة التميّز في المشاركة الطلابية.', photo: 'ppu-president' },
       { when: 'آب 2026', where: 'مؤتمر LCOY فلسطين، بوليتكنك فلسطين', title: 'مستقبلان، ونظارة واحدة', body: 'مثّلت Softofy Tech في جناحها بتجربة واقع افتراضي تُريك المكان نفسه قبل العمل المناخي وبعده. خرج الزوّار أهدأ ممّا دخلوا.', photo: 'softofy-badge' },
       { when: 'تشرين الأول 2026', where: 'رام الله', title: 'فلسطين الحادي عشر', body: 'ثلاثة أيام نعرض فيها «لقيتها»، مشروع تخرّجنا، كنموذج يعمل على جهاز لوحي، بنحو 30 ثانية لكل زائر. لم نفز هذه المرة، لكن الناس قالوا لنا إن الفكرة مطلوبة فعلًا، وجاءنا صاحب عمل بمشكلة حقيقية من عمله.', photo: 'pxi-booth', video: 'pxi-pitch' },
-      { when: 'كانون الأول 2026', where: '⁨Co.Te.De⁩، دورا', title: 'المركز الأول في يوم العرض', body: 'رفيق، المساعد الذكي الذي بنيته مع رنا المدهون لتطبيق نظام الديون من ⁨teajar⁩، حلّ في المركز الأول في يوم العرض الختامي لبرنامج ⁨Co.Te.De⁩ و⁨Gaza Sky Geeks⁩. انضمّت رنا عبر الإنترنت، وجرّبه الزوار بلهجاتهم.', photo: 'cotede-poster', photo2: 'cotede-demo-day' },
+      { when: 'كانون الأول 2026', where: '⁨Co.Te.De⁩، دورا', title: 'المركز الأول في يوم العرض', body: 'رفيق، المساعد الذكي الذي بنيته مع رنا المدهون لتطبيق نظام الديون من ⁨teajar⁩، حلّ في المركز الأول في يوم العرض الختامي لبرنامج ⁨Co.Te.De⁩ و⁨Gaza Sky Geeks⁩. انضمّت رنا عبر الإنترنت من غزة، وجرّبه الزوار بلهجاتهم.', photo: 'cotede-poster', photo2: 'cotede-demo-day' },
     ],
   },
   far: { km: 'كم', line: 'في مكانٍ ما في أوروبا، خطٌّ نحاسيّ في الرصيف يشير إلى الوطن.', to: 'القدس' },
