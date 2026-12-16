@@ -50,7 +50,7 @@ All motifs read their colours from CSS variables at draw time, so they repaint c
 Each project has a small working piece of its idea, running entirely in the browser:
 
 - **Pipeline machine:** feed one of four inputs through *Input → Understand (AI) → Decide (rules) → Output (human confirms)*.
-- **Note to Action:** type a shopkeeper's note in Arabic and watch it parse into a JSON proposal. If the amount or customer is missing, it asks instead of guessing. (A rule-based imitation of the real production service.)
+- **Rafiq:** type a shopkeeper's note in Arabic and watch it parse into a JSON proposal. If the amount or customer is missing, it asks instead of guessing. (A rule-based imitation of the real production service.)
 - **MobilityBridge eligibility:** move the sliders and see a deterministic verdict, with the reason for every rule.
 - **Verbivore:** the real bidi bug reproduced side by side with its fix, plus a frame-rate slider that recalculates render cost.
 
