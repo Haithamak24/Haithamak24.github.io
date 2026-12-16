@@ -94,7 +94,7 @@ Pushing to `main` rebuilds and redeploys the live site automatically.
 
 ## A note on content
 
-The code is mine to share; feel free to read it and learn from it. The photos, CV and personal text are not licensed for reuse.
+© 2026 Haitham Abu Khaled. All rights reserved. You're welcome to read the code and learn from it, but the code, design, photos, CV and personal text may not be copied or reused without my permission. See [LICENSE](LICENSE).
 
 <div align="center">
 
